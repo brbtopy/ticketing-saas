@@ -1,0 +1,63 @@
+# Build outputs
+backend/Api/bin/
+backend/Api/obj/
+frontend/dist/
+frontend/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Database
+*.db
+*.sqlite
+
+# Documentation files (generated during development)
+CLEANUP_SUMMARY.md
+DEPLOYMENT.md
+PROJECT_SUMMARY.md
